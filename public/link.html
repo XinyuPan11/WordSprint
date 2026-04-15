@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Link Accounts - WordSprint</title>
+  <link rel="stylesheet" href="/css/style.css" />
+</head>
+<body>
+  <div class="page-shell narrow">
+    <header class="topbar">
+      <div>
+        <p class="eyebrow">Link Accounts</p>
+        <h1>Connect one learner with one supervisor.</h1>
+      </div>
+      <a class="ghost-button" href="/">Home</a>
+    </header>
+
+    <section class="card">
+      <h2>Enter your partner's username</h2>
+      <form id="linkForm" class="stack">
+        <input type="text" name="partnerUsername" placeholder="Partner username" required />
+        <button type="submit">Link Accounts</button>
+      </form>
+      <p class="muted">Example: learner is linked with supervisor in the demo data.</p>
+    </section>
+  </div>
+
+  <div id="toast" class="toast hidden"></div>
+  <script src="/js/common.js"></script>
+  <script src="/js/link.js"></script>
+</body>
+</html>

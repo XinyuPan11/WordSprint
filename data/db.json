@@ -1,0 +1,72 @@
+{
+  "users": [
+    {
+      "id": 1,
+      "username": "learner",
+      "passwordHash": "$2b$10$sYuQddHb.bmmw5t.hWIWtOQ5XqKmhTrfukQTxXhqCWGOeXm9kzt8a",
+      "role": "learner",
+      "linkedUserId": 2,
+      "displayName": "Learner"
+    },
+    {
+      "id": 2,
+      "username": "supervisor",
+      "passwordHash": "$2b$10$v9JYjudwMi8NmcQKL3B0D.6Miv1cyCfEJfxyqAvY..U9U1jnTe1Xq",
+      "role": "supervisor",
+      "linkedUserId": 1,
+      "displayName": "Supervisor"
+    },
+    {
+      "id": 6,
+      "username": "Yuu",
+      "passwordHash": "$2b$10$IajTNrqfm7AgJPcFKUMTSeNVtowzPtR6pH57BMiULlWhThKRJF5fq",
+      "role": "learner",
+      "linkedUserId": null,
+      "displayName": "Yuu"
+    },
+    {
+      "id": 7,
+      "username": "pan",
+      "passwordHash": "$2b$10$SKEbuxKsOaLmdz.FtMihJOP0ulRgWedPxXfmesE3QaF.uHoTAim9q",
+      "role": "supervisor",
+      "linkedUserId": null,
+      "displayName": "pan"
+    }
+  ],
+  "learnerStats": [
+    {
+      "learnerId": 1,
+      "progress": 20,
+      "streak": 0,
+      "longestStreak": 0,
+      "totalWordsLearned": 0,
+      "totalGoalHits": 0,
+      "achievements": []
+    },
+    {
+      "learnerId": 5,
+      "progress": 0,
+      "streak": 0,
+      "longestStreak": 0,
+      "totalWordsLearned": 0,
+      "totalGoalHits": 0,
+      "achievements": []
+    },
+    {
+      "learnerId": 6,
+      "progress": 0,
+      "streak": 0,
+      "longestStreak": 0,
+      "totalWordsLearned": 0,
+      "totalGoalHits": 0,
+      "achievements": []
+    }
+  ],
+  "dailyRecords": [],
+  "supervisorComments": [],
+  "nextIds": {
+    "users": 8,
+    "records": 1,
+    "comments": 1
+  }
+}

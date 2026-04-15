@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Learner Dashboard - WordSprint</title>
+  <link rel="stylesheet" href="/css/style.css" />
+</head>
+<body>
+  <div class="page-shell">
+    <header class="topbar">
+      <div>
+        <p class="eyebrow">Learner Dashboard</p>
+        <h1>Track today, protect your streak.</h1>
+      </div>
+      <div class="actions">
+        <a class="ghost-button" href="/link.html">Link Supervisor</a>
+        <button id="logoutBtn" class="ghost-button">Logout</button>
+      </div>
+    </header>
+
+    <section class="grid stats-grid">
+      <div class="card stat-card">
+        <p>Overall Progress</p>
+        <h2 id="progressValue">0%</h2>
+        <div class="progress-bar"><div id="progressBar"></div></div>
+      </div>
+      <div class="card stat-card">
+        <p>Current Streak</p>
+        <h2 id="streakValue">0 days</h2>
+      </div>
+      <div class="card stat-card">
+        <p>Total Words Learned</p>
+        <h2 id="totalWordsValue">0</h2>
+      </div>
+      <div class="card stat-card">
+        <p>Goal Hits</p>
+        <h2 id="goalHitsValue">0</h2>
+      </div>
+    </section>
+
+    <section class="card banner">
+      <h3>Motivation</h3>
+      <p id="motivationText"></p>
+    </section>
+
+    <main class="grid two">
+      <section class="card">
+        <h2>Submit Today</h2>
+        <form id="submitForm" class="stack">
+          <input type="number" name="wordsLearned" placeholder="Words learned today" min="0" required />
+          <input type="number" name="targetWords" placeholder="Today's target words" min="1" required />
+          <input type="text" name="wrongWords" placeholder="Wrong words, separated by commas" />
+          <select name="mood">
+            <option>Easy</option>
+            <option selected>Normal</option>
+            <option>Hard</option>
+          </select>
+          <textarea name="note" rows="4" placeholder="Notes about today..."></textarea>
+          <button type="submit">Submit Daily Record</button>
+        </form>
+        <p id="alreadySubmitted" class="muted"></p>
+      </section>
+
+      <section class="card">
+        <h2>Achievements</h2>
+        <div id="achievements" class="badges"></div>
+        <h3>Top Wrong Words</h3>
+        <div id="wrongWordsList" class="list"></div>
+      </section>
+    </main>
+
+    <section class="card">
+      <h2>Recent Records</h2>
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th>Date</th>
+              <th>Words</th>
+              <th>Target</th>
+              <th>Status</th>
+              <th>Progress</th>
+              <th>Streak</th>
+              <th>Wrong Words</th>
+              <th>Comments</th>
+            </tr>
+          </thead>
+          <tbody id="recordsBody"></tbody>
+        </table>
+      </div>
+    </section>
+  </div>
+
+  <div id="toast" class="toast hidden"></div>
+  <script src="/js/common.js"></script>
+  <script src="/js/learner.js"></script>
+</body>
+</html>

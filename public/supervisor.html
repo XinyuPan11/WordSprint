@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Supervisor Dashboard - WordSprint</title>
+  <link rel="stylesheet" href="/css/style.css" />
+</head>
+<body>
+  <div class="page-shell">
+    <header class="topbar">
+      <div>
+        <p class="eyebrow">Supervisor Dashboard</p>
+        <h1>Keep the learner consistent.</h1>
+      </div>
+      <div class="actions">
+        <a class="ghost-button" href="/link.html">Link Learner</a>
+        <button id="logoutBtn" class="ghost-button">Logout</button>
+      </div>
+    </header>
+
+    <section class="grid stats-grid">
+      <div class="card stat-card">
+        <p>Learner</p>
+        <h2 id="learnerName">-</h2>
+      </div>
+      <div class="card stat-card">
+        <p>Progress</p>
+        <h2 id="progressValue">0%</h2>
+        <div class="progress-bar"><div id="progressBar"></div></div>
+      </div>
+      <div class="card stat-card">
+        <p>Current Streak</p>
+        <h2 id="streakValue">0 days</h2>
+      </div>
+      <div class="card stat-card">
+        <p>Longest Streak</p>
+        <h2 id="longestStreakValue">0 days</h2>
+      </div>
+    </section>
+
+    <main class="grid two">
+      <section class="card">
+        <h2>Weekly Summary</h2>
+        <div id="weeklySummary" class="list"></div>
+      </section>
+      <section class="card">
+        <h2>Recent Comments</h2>
+        <div id="commentsList" class="list"></div>
+      </section>
+    </main>
+
+    <section class="card">
+      <h2>Recent Records</h2>
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th>Date</th>
+              <th>Words</th>
+              <th>Target</th>
+              <th>Status</th>
+              <th>Mood</th>
+              <th>Wrong Words</th>
+              <th>Note</th>
+              <th>Comment</th>
+            </tr>
+          </thead>
+          <tbody id="recordsBody"></tbody>
+        </table>
+      </div>
+    </section>
+  </div>
+
+  <div id="toast" class="toast hidden"></div>
+  <script src="/js/common.js"></script>
+  <script src="/js/supervisor.js"></script>
+</body>
+</html>
